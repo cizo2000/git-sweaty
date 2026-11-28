@@ -10681,6 +10681,20 @@
       "subtype": "Walk",
       "type": "WalkHike",
       "year": 2026
+    },
+    {
+      "date": "2026-11-27",
+      "hour": 23,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
+    },
+    {
+      "date": "2026-11-28",
+      "hour": 13,
+      "subtype": "Walk",
+      "type": "WalkHike",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -22730,6 +22744,24 @@
           "distance": 524.9,
           "elevation_gain": 33.0,
           "moving_time": 441.0
+        },
+        "2026-11-27": {
+          "activity_ids": [
+            21147980331
+          ],
+          "count": 1,
+          "distance": 2371.7,
+          "elevation_gain": 4.0,
+          "moving_time": 2110.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            21157824032
+          ],
+          "count": 1,
+          "distance": 7947.5,
+          "elevation_gain": 182.0,
+          "moving_time": 12106.0
         }
       },
       "WinterSports": {
@@ -22799,7 +22831,7 @@
       }
     }
   },
-  "generated_at": "2026-11-27T23:07:06.099465+00:00",
+  "generated_at": "2026-11-28T21:59:04.021222+00:00",
   "other_bucket": "OtherSports",
   "type_meta": {
     "GymCardio": {
