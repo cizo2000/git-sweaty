@@ -16806,5 +16806,16 @@
     "start_date_local": "2026-11-28T13:05:28Z",
     "type": "WalkHike",
     "year": 2026
+  },
+  {
+    "date": "2026-11-29",
+    "distance": 2789.5,
+    "elevation_gain": 80.0,
+    "id": 21165064685,
+    "moving_time": 3379.0,
+    "raw_type": "Hike",
+    "start_date_local": "2026-11-29T12:02:04Z",
+    "type": "WalkHike",
+    "year": 2026
   }
 ]
