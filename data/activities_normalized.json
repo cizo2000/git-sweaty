@@ -16839,5 +16839,27 @@
     "start_date_local": "2026-12-09T23:23:54Z",
     "type": "WalkHike",
     "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 12417.6,
+    "elevation_gain": 1605.6,
+    "id": 21495527686,
+    "moving_time": 6208.0,
+    "raw_type": "AlpineSki",
+    "start_date_local": "2026-12-28T09:48:50Z",
+    "type": "WinterSports",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-28",
+    "distance": 8952.5,
+    "elevation_gain": 253.0,
+    "id": 21501230103,
+    "moving_time": 7466.0,
+    "raw_type": "Hike",
+    "start_date_local": "2026-12-28T18:11:48Z",
+    "type": "WalkHike",
+    "year": 2026
   }
 ]

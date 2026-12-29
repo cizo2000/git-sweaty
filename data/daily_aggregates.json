@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:21:15.656578+00:00",
+  "generated_at": "2026-12-29T00:01:20.635496+00:00",
   "years": {
     "2017": {
       "Ride": {
@@ -12092,6 +12092,15 @@
           "distance": 2799.0,
           "elevation_gain": 20.2,
           "moving_time": 2110.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21501230103
+          ],
+          "count": 1,
+          "distance": 8952.5,
+          "elevation_gain": 253.0,
+          "moving_time": 7466.0
         }
       },
       "WinterSports": {
@@ -12157,6 +12166,15 @@
           "distance": 8919.7,
           "elevation_gain": 1098.4,
           "moving_time": 3566.0
+        },
+        "2026-12-28": {
+          "activity_ids": [
+            21495527686
+          ],
+          "count": 1,
+          "distance": 12417.6,
+          "elevation_gain": 1605.6,
+          "moving_time": 6208.0
         }
       }
     }
