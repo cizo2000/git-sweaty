@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:09:17.092471+00:00",
+  "generated_at": "2027-01-01T21:32:01.326902+00:00",
   "years": {
     "2017": {
       "Ride": {
@@ -12202,6 +12202,19 @@
           "distance": 12417.6,
           "elevation_gain": 1605.6,
           "moving_time": 6208.0
+        }
+      }
+    },
+    "2027": {
+      "WalkHike": {
+        "2027-01-01": {
+          "activity_ids": [
+            21547682728
+          ],
+          "count": 1,
+          "distance": 9980.1,
+          "elevation_gain": 48.0,
+          "moving_time": 8922.0
         }
       }
     }
